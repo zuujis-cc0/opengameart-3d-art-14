@@ -1,0 +1,132 @@
+# Blender MTL File: 'mansion map 1 convert.blend'
+# Material Count: 12
+
+newmtl books.001
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\Unity\groundhog\Assets\Art\Textures\books.png
+
+newmtl brick
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.613328 0.214736 0.159926
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\brick.png
+
+newmtl glass
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl grass
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.143905 0.741329 0.049351
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\grass.png
+
+newmtl hedge
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.119394 0.458661 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\grass.png
+
+newmtl rug
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.115969 0.075186
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\rug oriental.png
+
+newmtl stone
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.592452 0.613328 0.587468
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\stone.png
+
+newmtl tile
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\tile.png
+
+newmtl wallpaper
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.757328 0.179649 0.150709
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\fabric.png
+
+newmtl wine
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.271594 0.164290 0.335995
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+
+newmtl wood
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\wood.png
+
+newmtl wood.001
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.660121 0.666661 0.618794
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 0
+map_Kd C:\\Unity\\groundhog\\Assets\\Art\\Textures\\wood2.png

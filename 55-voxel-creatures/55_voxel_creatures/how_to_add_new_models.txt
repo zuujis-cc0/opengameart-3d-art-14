@@ -1,0 +1,8 @@
+1. Open Magicavoxel 0.97.2
+2. Create a new model
+3. export bake 
+4. Open Blender 2.79
+5. Import ply
+6. Edit mode - remove doubles
+7. Create uv, create textures - vertex colors bake
+8. Edit mode - mesh - delete - limited desolve
